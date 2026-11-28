@@ -71,10 +71,10 @@ Example:
 HEALTH FACTOR MONITOR
 ---------------------
 Base:   🟨 1.32
-        Required contribution (BTC): USD 850.00
+        Required contribution BTC: USD 850.00
 
 Solana: 🟥 1.08
-        Required contribution (SOL): unavailable (insufficient data)
+        Required contribution SOL: unavailable (insufficient data)
 ```
 
 ### How the Application Works
@@ -207,9 +207,9 @@ HEALTH FACTOR MONITOR
 ---------------------
 Desired Health Factor: 2.00
 Base:   🟨 1.32
-        Required contribution (BTC): USD 850.00
+        Required contribution BTC: USD 850.00
 Solana: 🟥 1.08
-        Required contribution (SOL): USD 620.00
+        Required contribution SOL: USD 620.00
 ```
 
 Contribution amounts are illustrative. The CLI shows an estimate (or an

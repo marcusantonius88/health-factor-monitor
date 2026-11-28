@@ -44,7 +44,7 @@ func FormatResults(results []domain.ProviderResult) string {
 				case domain.ContributionStatusAvailable:
 					fmt.Fprintf(
 						&buf,
-						"\tRequired contribution (%s): USD %s\n",
+						"\tRequired contribution %s: USD %s\n",
 						r.ContributionEstimate.AssetSymbol,
 						formatUSD(r.ContributionEstimate.AmountUSD),
 					)
@@ -55,7 +55,7 @@ func FormatResults(results []domain.ProviderResult) string {
 					}
 					fmt.Fprintf(
 						&buf,
-						"\tRequired contribution (%s): unavailable (%s)\n",
+						"\tRequired contribution %s: unavailable (%s)\n",
 						r.ContributionEstimate.AssetSymbol,
 						reason,
 					)

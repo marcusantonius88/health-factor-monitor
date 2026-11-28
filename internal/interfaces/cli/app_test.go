@@ -72,9 +72,9 @@ func TestFormatResultsContributionEstimateLines(t *testing.T) {
 	got := FormatResults(results)
 	want := "HEALTH FACTOR MONITOR\n---------------------\nDesired Health Factor: 2.00\n" +
 		"Base:\t🟨 1.32\n" +
-		"\tRequired contribution (BTC): USD 1,850.50\n" +
+		"\tRequired contribution BTC: USD 1,850.50\n" +
 		"Solana:\t🟥 1.08\n" +
-		"\tRequired contribution (SOL): USD 620.00\n"
+		"\tRequired contribution SOL: USD 620.00\n"
 	if got != want {
 		t.Fatalf("FormatResults() = %q, want %q", got, want)
 	}
@@ -142,7 +142,7 @@ func TestFormatResultsGreenHealthFactorBelowDesiredTarget(t *testing.T) {
 	got := FormatResults(results)
 	want := "HEALTH FACTOR MONITOR\n---------------------\nDesired Health Factor: 2.00\n" +
 		"Base:\t🟩 1.50\n" +
-		"\tRequired contribution (BTC): USD 850.00\n"
+		"\tRequired contribution BTC: USD 850.00\n"
 	if got != want {
 		t.Fatalf("FormatResults() = %q, want %q", got, want)
 	}
@@ -187,9 +187,9 @@ func TestFormatResultsUnavailableContributionEstimates(t *testing.T) {
 	got := FormatResults(results)
 	want := "HEALTH FACTOR MONITOR\n---------------------\nDesired Health Factor: 2.00\n" +
 		"Base:\t🟨 1.32\n" +
-		"\tRequired contribution (BTC): unavailable (BTC price data unavailable)\n" +
+		"\tRequired contribution BTC: unavailable (BTC price data unavailable)\n" +
 		"Solana:\t🟥 1.08\n" +
-		"\tRequired contribution (SOL): unavailable (risk parameters unconfirmed)\n"
+		"\tRequired contribution SOL: unavailable (risk parameters unconfirmed)\n"
 	if got != want {
 		t.Fatalf("FormatResults() = %q, want %q", got, want)
 	}
