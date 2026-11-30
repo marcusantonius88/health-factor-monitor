@@ -70,11 +70,11 @@ Example:
 ```text
 HEALTH FACTOR MONITOR
 ---------------------
-Base:   🟨 1.32
-        Required contribution BTC: USD 850.00
-
-Solana: 🟥 1.08
-        Required contribution SOL: unavailable (insufficient data)
+Desired Health Factor: 2.00
+Base:	🟩 1.52
+	Required contribution BTC: USD 2,599.77
+Solana:	🟩 1.76
+	Required contribution SOL: USD 188.56
 ```
 
 ### How the Application Works
