@@ -197,7 +197,7 @@ you want to select a different configuration file.
 For development, the CLI can still be run from the source tree:
 
 ```bash
-go run ./cmd/hfmon -config ./config.json
+go run ./cmd/hfmon
 ```
 
 ### 4. Example Output
@@ -206,10 +206,10 @@ go run ./cmd/hfmon -config ./config.json
 HEALTH FACTOR MONITOR
 ---------------------
 Desired Health Factor: 2.00
-Base:   🟨 1.32
-        Required contribution BTC: USD 850.00
-Solana: 🟥 1.08
-        Required contribution SOL: USD 620.00
+Base:	🟩 1.52
+	Required contribution BTC: USD 2,599.77
+Solana:	🟩 1.76
+	Required contribution SOL: USD 188.56
 ```
 
 Contribution amounts are illustrative. The CLI shows an estimate (or an
@@ -225,6 +225,7 @@ automatically. Configure the global file in the OS user configuration directory:
 
 ```bash
 mkdir -p "$HOME/.config/hf"
+# Run this command from the project root.
 cp ./config.json "$HOME/.config/hf/config.json"
 hf
 ```
@@ -246,7 +247,7 @@ Resolution order:
 ### 5. Filter by Protocol
 
 ```bash
-hf -config ./config.json -protocol aave
+hf -protocol aave
 ```
 
 ---
@@ -278,8 +279,8 @@ internal/
     aave/
     kamino/
     config/
-interfaces/
-  cli/
+  interfaces/
+    cli/
 tests/
   integration/
   testdata/
