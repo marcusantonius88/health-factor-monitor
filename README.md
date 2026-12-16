@@ -4,6 +4,10 @@
 
 A Go CLI for querying lending positions' Health Factors, ranking risk, and presenting results clearly — built with fault tolerance and an extensible provider architecture.
 
+The Aave position used by the Base integration runs on **Base**, an Ethereum
+Layer 2 network. Ethereum remains the EVM compatibility reference and the
+`ethereum` entry is used separately for Aave on Ethereum Mainnet.
+
 ---
 
 ## 🎯 Problem
@@ -28,7 +32,8 @@ The MVP focuses on productivity and reliability.
 
 ### Current Features
 
-- Support for Aave on Base and Ethereum Mainnet;
+- Support for Aave on Ethereum Mainnet;
+- Support for Aave on **Base, an Ethereum Layer 2 network**;
 - Support for Kamino on Solana;
 - Load and validate configuration from JSON;
 - Validate RPC endpoint entries and wallet addresses;
@@ -121,7 +126,7 @@ The architecture follows a provider interface pattern, enabling the addition of 
 ### Supported Protocols and Networks
 
 - Aave on Ethereum Mainnet
-- Aave on Base (Layer 2)
+- Aave on Base, an Ethereum-compatible Layer 2 network
 - Kamino on Solana
 
 ### Integrations and Formats
