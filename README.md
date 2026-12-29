@@ -127,7 +127,7 @@ The architecture follows a provider interface pattern, enabling the addition of 
 
 - Aave on Ethereum Mainnet;
 - Aave on Base, an Ethereum-compatible Layer 2 network;
-- Kamino on Solana
+- Kamino on Solana;
 
 ### Integrations and Formats
 
