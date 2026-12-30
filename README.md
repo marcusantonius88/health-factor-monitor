@@ -131,7 +131,7 @@ The architecture follows a provider interface pattern, enabling the addition of 
 
 ### Integrations and Formats
 
-- JSON-RPC for Ethereum and Base
+- JSON-RPC for Ethereum and Base;
 - REST API for Kamino
 - Ethereum and Solana address validation
 - JSON configuration loading
